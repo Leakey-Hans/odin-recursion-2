@@ -12,5 +12,5 @@ describe('iterative Fibonacci', () => {
     });
     test('returns an empty array for 0', () => {
         expect(iterativeFibonacci(0)).toEqual([]);
+    });
 });
-})
